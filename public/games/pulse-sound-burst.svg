@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 820" fill="none">
+<!-- Original static sound-inspired illustration. Not an app screenshot or promised visual mode. -->
+<defs>
+<linearGradient id="ribbon" x1="78" y1="140" x2="594" y2="705" gradientUnits="userSpaceOnUse"><stop stop-color="#54f1e0"/><stop offset=".35" stop-color="#9c8dff"/><stop offset=".68" stop-color="#f77bd5"/><stop offset="1" stop-color="#ffe29a"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#b985e7" stop-opacity=".24"/><stop offset="1" stop-color="#b985e7" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="350" cy="408" rx="327" ry="375" fill="url(#halo)"/>
+<g stroke="url(#ribbon)" stroke-linecap="round">
+<path d="M230 420C57 344 49 254 105 156S97 42 37 19" stroke-width="12" opacity=".85"/>
+<path d="M231 420C68 354 59 256 115 166S110 44 53 16" stroke-width="2"/>
+<path d="M433 425C617 414 659 295 602 201S541 85 650 41" stroke-width="14" opacity=".8"/>
+<path d="M434 428C630 423 672 294 616 199S560 90 662 55" stroke-width="2"/>
+<path d="M312 425C386 157 453 179 414 84S333 59 356 6" stroke-width="8"/>
+<path d="M341 461C180 631 20 554 45 689S146 738 91 805" stroke-width="11" opacity=".85"/>
+<path d="M349 470C187 638 30 561 60 686S162 744 107 814" stroke-width="2"/>
+<path d="M441 485C608 546 625 677 580 738S589 797 644 803" stroke-width="8"/>
+<path d="M210 396C29 421 9 493 22 559M462 342C645 349 649 487 669 522" stroke-width="3" opacity=".85"/>
+<ellipse cx="342" cy="405" rx="323" ry="166" transform="rotate(-31 342 405)" stroke-width="1.5" opacity=".65"/>
+<ellipse cx="342" cy="405" rx="277" ry="348" transform="rotate(24 342 405)" stroke-width="1" opacity=".35"/>
+</g>
+<g stroke="#83eedb" stroke-width="2.2" opacity=".85"><path d="m86 94-15-24m26 21 2-27M43 327 8 306m42 35-40 5M576 111l24-33m-10 41 36-13M624 577l39 19m-43-5 14 35M179 746l-12 37m22-32 9 33"/><path d="m32 179 7-12 7 12-7 12Zm578 305 7-12 7 12-7 12Zm-130 269 7-12 7 12-7 12Z"/></g>
+<g fill="#d3adff"><circle cx="140" cy="38" r="5"/><circle cx="23" cy="244" r="4"/><circle cx="633" cy="154" r="4"/><circle cx="659" cy="385" r="5"/><circle cx="31" cy="612" r="5"/><circle cx="539" cy="795" r="5"/><circle cx="271" cy="788" r="3"/><circle cx="502" cy="34" r="3"/></g>
+<g fill="#ffe1a4"><path d="m198 76 4 10 11 4-11 4-4 11-4-11-11-4 11-4ZM638 675l4 10 11 4-11 4-4 11-4-11-11-4 11-4ZM68 460l4 10 11 4-11 4-4 11-4-11-11-4 11-4Z"/></g>
+</svg>

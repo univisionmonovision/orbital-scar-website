@@ -1,0 +1,42 @@
+.oss-home .release-media {
+  width: 100%;
+  min-width: 0;
+  font-size: 1rem;
+  font-weight: 550;
+}
+.oss-home .release-films {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+}
+.oss-home .release-films a {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.oss-home .release-media summary {
+  display: list-item;
+  list-style: disclosure-closed inside;
+  line-height: 1.5;
+  padding: .625rem 0;
+  cursor: pointer;
+}
+.oss-home .release-media details[open] summary { list-style-type: disclosure-open }
+.oss-home .release-media summary:focus-visible,
+.oss-home .release-media a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px }
+.oss-home .release-shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 6rem), 1fr));
+  gap: .625rem;
+  padding-block: .375rem;
+}
+.oss-home .release-shots img {
+  aspect-ratio: 9 / 16;
+  width: 100%;
+  border-radius: .45rem;
+  border: 1px solid #8887;
+}
+.oss-home .release-shots a:hover img { border-color: currentColor }

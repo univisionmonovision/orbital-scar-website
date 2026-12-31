@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 112" fill="none">
+<!-- Original provisional creature doodle for website decoration; not final game art. -->
+<rect width="120" height="112" rx="12" fill="#2c2633"/>
+<g stroke="#b69bc6" stroke-width="1" opacity=".45"><path d="M12 28h96M12 85h96M26 12v88M94 12v88"/><circle cx="60" cy="56" r="39" stroke-dasharray="3 5"/></g>
+<path d="M27 75c-5-14-3-30 8-36l-1-17 16 12c8-3 16-3 23 0l14-11 1 18c11 9 12 29 5 38-9 11-57 9-66-4Z" fill="#b7a0c6" stroke="#e3cee7" stroke-width="1.6"/>
+<path d="M34 62c12 9 38 10 52-1-5 20-44 24-52 1Z" fill="#302739"/><path d="m43 67 5 11 5-9m10 0 5 10 6-12" fill="#f4e9cc"/>
+<ellipse cx="44" cy="50" rx="5" ry="7" fill="#302739"/><ellipse cx="75" cy="49" rx="5" ry="7" fill="#302739"/><circle cx="45" cy="48" r="1.5" fill="#f4e9cc"/><circle cx="76" cy="47" r="1.5" fill="#f4e9cc"/>
+<path d="m27 85-6 9m70-9 6 9" stroke="#d9b7a2" stroke-width="3" stroke-linecap="round"/>
+</svg>

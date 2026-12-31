@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" fill="none">
+<!-- Original decorative woodland/mycelium study. Not gameplay. -->
+<g stroke="#537451" stroke-width="1.4" opacity=".65">
+<path d="M6 82C69 78 66 41 123 48S196 90 243 52 313 23 354 16"/>
+<path d="M43 77 35 51M72 60 63 32M106 48 101 16M131 50 147 24M160 61 181 39M192 70 200 92M223 65 212 39M251 46 256 19M282 29 306 49M316 20 322 4"/>
+</g><g fill="#6f8d5b"><ellipse cx="35" cy="46" rx="7" ry="4" transform="rotate(30 35 46)"/><ellipse cx="64" cy="28" rx="9" ry="4" transform="rotate(35 64 28)"/><ellipse cx="148" cy="21" rx="8" ry="4" transform="rotate(-40 148 21)"/><ellipse cx="211" cy="35" rx="9" ry="4" transform="rotate(40 211 35)"/><ellipse cx="306" cy="52" rx="8" ry="4" transform="rotate(30 306 52)"/></g>
+<g stroke="#264a32" stroke-width="1.8"><path d="M97 19v18m-14-18c2-18 26-18 29 0Z" fill="#cedbb6"/><path d="M251 21v15m-11-15c2-15 21-15 24 0Z" fill="#c6d6a6"/></g>
+<g fill="#a0b481"><circle cx="96" cy="11" r="2"/><circle cx="103" cy="13" r="1.4"/><circle cx="69" cy="62" r="3"/><circle cx="178" cy="67" r="3"/><circle cx="281" cy="29" r="3"/></g>
+</svg>

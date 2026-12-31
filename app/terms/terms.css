@@ -1,0 +1,50 @@
+.terms-card { max-width: 860px; padding-block: clamp(3rem, 7vw, 6rem); }
+.terms-card h1 { font-size: clamp(2.5rem, 7vw, 4.7rem); line-height: 1.06; letter-spacing: -0.045em; }
+.terms-card h2 { color: #eef2f4; font-size: clamp(1.15rem, 3vw, 1.4rem); line-height: 1.4; font-weight: 600; }
+.terms-card p, .terms-card dd, .terms-contents li { color: #b5c1cc; line-height: 1.8; font-size: 1rem; }
+.terms-card a { color: #a9d8f2; text-underline-offset: 0.2em; overflow-wrap: anywhere; }
+.terms-card a:focus-visible, .terms-page .legal-back:focus-visible { outline: 2px solid #eab775; outline-offset: 5px; border-radius: 2px; }
+.terms-card:focus { outline: none; }
+.terms-date { margin-block: 1.5rem; font-size: 0.9rem !important; }
+.terms-trader { border-block: 1px solid #344453; margin-top: 2rem; padding-block: 1.5rem; }
+.terms-trader h2 { margin-top: 0; }
+.terms-trader dl { margin-bottom: 0; }
+.terms-trader dl div { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 1rem; margin-block: 0.7rem; }
+.terms-trader dt { color: #b5c1cc; line-height: 1.8; font-size: 0.95rem; }
+.terms-trader dd { margin: 0; overflow-wrap: anywhere; }
+.terms-contents { margin-block: 2rem 3rem; }
+.terms-contents ol { padding-left: 1.4rem; }
+.terms-contents li { margin-block: 0.5rem; padding-left: 0.3rem; }
+.terms-sections section { scroll-margin-top: 1.5rem; border-top: 1px solid #293642; padding-block: 1.5rem; }
+.terms-sections h2 { margin-top: 0; }
+.terms-sections p { margin: 1rem 0 0; }
+.terms-footer { display: flex; flex-wrap: wrap; gap: 1rem 1.6rem; border-top: 1px solid #344453; padding-top: 2rem; }
+.terms-skip { position: absolute; left: 1rem; top: -100px; z-index: 10; padding: 0.8rem 1rem; background: #eef2f4; color: #111820; }
+.terms-skip:focus { top: 1rem; }
+@media (max-width: 480px) {
+  .terms-trader dl div { grid-template-columns: 1fr; gap: 0.1rem; margin-block: 1rem; }
+  .terms-trader dt { font-weight: 650; }
+}
+@media print {
+  .terms-page { background: white; }
+  .terms-page .legal-header, .terms-contents, .terms-footer, .terms-skip { display: none; }
+  .terms-card { width: 100%; max-width: none; padding: 0; }
+  .terms-card p, .terms-card dd, .terms-card dt, .terms-card h1, .terms-card h2, .terms-card a { color: black; }
+  .terms-card h1 { font-size: 28pt; }
+  .terms-sections h2 { break-after: avoid; }
+  .terms-sections p { orphans: 3; widows: 3; }
+}
+
+.terms-sections h3 { color: #eef2f4; font-size: 1.08rem; line-height: 1.5; margin: 1.7rem 0 0.5rem; }
+.terms-withdrawal address { font-style: normal; color: #b5c1cc; line-height: 1.8; margin-block: 1.5rem; overflow-wrap: anywhere; }
+.terms-form-fields { margin-block: 1.5rem; }
+.terms-form-fields div { margin-block: 1.2rem; break-inside: avoid; }
+.terms-form-fields dt { color: #eef2f4; line-height: 1.6; }
+.terms-form-fields dd { margin: 0; }
+.terms-form-line { display: block; min-height: 2rem; border-bottom: 1px solid #718395; }
+.terms-form-sources { padding-left: 1.3rem; line-height: 1.8; }
+@media print {
+  .terms-sections h3, .terms-withdrawal address, .terms-form-fields dt { color: black; }
+  .terms-form-line { border-color: #555; }
+  .terms-withdrawal { break-before: page; }
+}

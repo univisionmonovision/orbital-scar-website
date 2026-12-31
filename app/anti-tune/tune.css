@@ -1,0 +1,73 @@
+.at22{--acid:#c9ff58;--dim:#b8babe;--edge:#384239;--panel:#1d2422;color:#faf9f4;background:radial-gradient(ellipse at 84% 16%,#22351d 0,transparent 34%),#0e1112;line-height:1.52;font-family:var(--font-geist-sans),Arial,sans-serif;padding:0 max(5vw,calc((100% - 1170px)/2))}
+.at22 *{box-sizing:border-box}
+.at22 .at-skip{position:absolute;left:-9999px}
+.at22 .at-skip:focus{left:20px;top:10px;padding:12px;background:#000}
+.at22 :focus-visible{outline:3px solid #81e7ff;outline-offset:4px}
+.at22 header,.at22 footer,.at22 .at-brand,.at22 .at-top,.at22 .at-top span,.at22 .at-controls,.at22 .at-controls button,.at22 .at-films a,.at22 .at-install{display:flex;gap:12px;align-items:center}
+.at22 header{justify-content:space-between;min-height:88px;border-bottom:1px solid var(--edge);font-size:15px}
+.at22 .at-brand{font-size:18px;font-weight:750;letter-spacing:-.04em}
+.at22 a{text-decoration:none;color:inherit}
+.at22 a:hover{color:var(--acid)}
+.at22 .at-hero,.at22 .at-studio{display:grid;grid-template-columns:1fr 1.08fr;gap:6%;align-items:center;padding:76px 0 92px}
+.at22 .at-eyebrow,.at22 .at-top{font:700 13px var(--font-geist-mono),monospace;letter-spacing:.09em;color:var(--acid);margin:0 0 24px}
+.at22 h1,.at22 h2{font-weight:770;letter-spacing:-.067em;line-height:.98;text-wrap:balance;margin:0}
+.at22 h1{font-size:clamp(60px,7.05vw,100px)}
+.at22 h1 em{color:var(--acid);font-style:normal}
+.at22 .at-intro,.at22 .at-studio p:not(.at-eyebrow){color:#d2d7d4;font-size:clamp(18px,1.5vw,22px);margin:25px 0;max-width:38ch}
+.at22 a.at-install{background:var(--acid);padding:16px 23px;width:fit-content;border-radius:99px;color:#151b10;font-weight:740}
+.at22 a.at-install:hover{background:#e2ffab}
+.at22 small{display:block;font-size:14px;color:var(--dim);margin-top:15px}
+.at22 .at-lab{padding:clamp(18px,2.3vw,32px);border:1px solid #414b43;background:#131917;border-radius:30px;min-width:0;box-shadow:0 36px 90px #0005}
+.at22 .at-top{justify-content:space-between;margin-bottom:18px}
+.at22 .at-top span+span{letter-spacing:0;color:var(--dim);font-weight:500;gap:7px}
+.at22 .at-scope{padding:18px 14px;border-radius:17px;background:repeating-linear-gradient(90deg,#becdaa0d 0 1px,transparent 1px 17px),#0a0f0c;text-align:center}
+.at22 .at-scope p{margin:10px 0 0;font-weight:600;font-size:17px}
+.at22 .at-bars{height:96px;display:flex;align-items:center;gap:3px}
+.at22 .at-bars i{flex:1;background:var(--acid);border-radius:3px}
+.at22 .at-controls{margin-top:14px;align-items:stretch}
+.at22 button{cursor:pointer;font-family:inherit;font-weight:680;line-height:1.25;border:1px solid var(--edge);border-radius:14px;background:var(--panel);color:#fff}
+.at22 .at-controls button{justify-content:center;gap:8px;padding:12px;font-size:15px;min-height:52px;flex:1}
+.at22 button svg{flex-shrink:0}
+.at22 .at-controls .at-wet{background:var(--acid);color:#11170c;flex:1.6}
+.at22 .at-live{color:var(--dim);font-size:14px;margin:24px 0 11px}
+.at22 .at-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.at22 .at-grid button{text-align:left;padding:13px 14px;font-size:16px}
+.at22 .at-grid small{font-weight:500;margin-top:5px;font-size:13px}
+.at22 .at-grid button[aria-pressed=true]{border-color:var(--acid);background:#25341b;color:var(--acid)}
+.at22 button:hover{border-color:#f7ffd6;filter:brightness(1.09)}
+.at22 h2{font-size:clamp(46px,5.2vw,76px)}
+.at22 .at-phones{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:24px 3% 48px}
+.at22 .at-phones img{width:100%;height:auto;border:1px solid #49574c;border-radius:22px;box-shadow:0 24px 48px #0007}
+.at22 .at-phones img+img{transform:translateY(38px)}
+.at22 .at-studio,.at22 .at-films,.at22 footer{border-top:1px solid var(--edge)}
+.at22 .at-films{padding:72px 0 88px}
+.at22 .at-films>div{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:32px}
+.at22 .at-films a{border:1px solid var(--edge);font-weight:700;font-size:clamp(18px,2vw,25px);gap:20px;background:var(--panel);padding:28px;border-radius:18px;letter-spacing:-.035em}
+.at22 .at-films svg{flex-shrink:0;color:var(--acid)}
+.at22 .at-films svg:last-child{margin-left:auto}
+.at22 .at-films small{margin:2px 0 0;letter-spacing:0;font-weight:450}
+.at22 footer{font-size:14px;padding:28px 0 56px;flex-wrap:wrap;gap:20px;color:#bbc6bd}
+.at22 footer span{margin-right:auto}
+@media(max-width:860px){
+.at22 .at-hero,.at22 .at-studio,.at22 .at-films>div{grid-template-columns:100%;gap:36px}
+.at22 .at-hero,.at22 .at-studio,.at22 .at-films{padding:45px 0}
+.at22 .at-films>div{gap:12px}
+.at22 .at-brand{font-size:16px;gap:6px}
+.at22 header{font-size:13px;min-height:72px}
+.at22 header img{width:33px;height:33px}
+.at22 h1{font-size:clamp(52px,12vw,82px)}
+.at22 .at-grid button{font-size:15px;padding:12px 10px;overflow-wrap:anywhere}
+.at22 .at-bars{gap:2px}
+.at22 .at-controls{gap:7px}
+.at22 .at-controls button{font-size:14px;padding:10px 6px;gap:6px}
+.at22 .at-films a{padding:19px;gap:14px}
+.at22 footer span{width:100%}
+.at22 .at-phones{padding:0 0 40px}
+.at22 .at-phones img{border-radius:15px}
+}
+@media(max-width:380px){.at22 .at-brand{font-size:14px}.at22 header{font-size:12px}.at22 .at-lab{padding:14px}.at22 .at-grid button{font-size:14px}}
+
+.at22 .at-films a:first-child{grid-column:1/-1;min-height:184px;padding:clamp(22px,4vw,46px);background:linear-gradient(90deg,#101714 8%,#101714ef 42%,#10171455 83%,#101714c7),url(/games/anti-tune-feature.png) 100% 48% / 62% auto no-repeat,#121816;font-size:clamp(24px,3vw,42px)}
+.at22 .at-films a:first-child small{font-size:16px;color:var(--acid)}
+@media(max-width:650px){.at22 .at-films a:first-child{min-height:140px;background-size:cover;background-position:50% 48%;gap:12px;text-shadow:0 1px 7px #000}}
+
